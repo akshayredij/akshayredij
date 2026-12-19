@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://akshayredij.com/">
-  <img src="./assets/hero-banner.png" alt="Akshay Redij - Indian Journalist, Photojournalist and Documentary Filmmaker" width="100%">
+  <img src="./assets/hero-banner.png.png" alt="Akshay Redij - Indian Journalist, Photojournalist and Documentary Filmmaker" width="100%">
 </a>
 
 <br>
